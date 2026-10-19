@@ -52,7 +52,7 @@ h1, h2, .result-score, .mode strong { font-family: 'Fredoka', sans-serif; }
 #startScreen h1 { text-align: center; font-size: 2.2rem; font-weight: 700; }
 .lead { text-align: center; color: var(--muted); margin: 12px auto 28px; max-width: 42ch; line-height: 1.6; }
 
-.options { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.options { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 
 .mode {
   background: var(--panel-2);
