@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quizmaster</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="shell">
+
+  <section class="screen active" id="startScreen">
+    <div class="start-art">🧠</div>
+    <h1>Quizmaster</h1>
+    <p class="lead">Test your knowledge across science, history, geography and more. You have 15 seconds per question.</p>
+    <div class="options">
+      <button class="mode" data-count="5">
+        <strong>Quick</strong><span>5 questions</span>
+      </button>
+      <button class="mode" data-count="10">
+        <strong>Standard</strong><span>10 questions</span>
+      </button>
+      <button class="mode" data-count="15">
+        <strong>Marathon</strong><span>15 questions</span>
+      </button>
+    </div>
+    <p class="best" id="bestScore"></p>
+  </section>
+
+  <section class="screen" id="quizScreen">
+    <header class="quiz-head">
+      <span class="q-counter" id="qCounter">Question 1 of 10</span>
+      <span class="q-score" id="qScore">Score 0</span>
+    </header>
+
+    <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+
+    <div class="timer-wrap">
+      <div class="timer-ring" id="timerRing">
+        <span id="timerValue">15</span>
+      </div>
+    </div>
+
+    <h2 class="question" id="question">…</h2>
+
+    <div class="answers" id="answers"></div>
+  </section>
+
+  <section class="screen" id="resultScreen">
+    <div class="result-art" id="resultArt">🎉</div>
+    <h1 id="resultTitle">Nice work!</h1>
+    <p class="result-sub" id="resultSub"></p>
+    <div class="result-score"><span id="resultScore">0</span><small>/ <span id="resultTotal">10</span></small></div>
+
+    <div class="review" id="review"></div>
+
+    <div class="result-actions">
+      <button class="btn primary" id="retryBtn">Play again</button>
+      <button class="btn ghost" id="homeBtn">Change mode</button>
+    </div>
+  </section>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
