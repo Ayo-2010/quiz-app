@@ -2,6 +2,14 @@
 
 A timed multiple-choice quiz across mixed topics.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Three lengths: 5, 10 or 15 questions
